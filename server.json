@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.usenetstate/statsnet",
+  "name": "io.github.statsnethq/statsnet",
   "title": "Statsnet",
   "description": "Background check any company in the world: registration, executives, courts and finances.",
   "version": "1.0.1",
   "websiteUrl": "https://statsnet.co",
   "repository": {
-    "url": "https://github.com/usenetstate/statsnet-mcp",
+    "url": "https://github.com/statsnethq/statsnet-mcp",
     "source": "github"
   },
   "remotes": [

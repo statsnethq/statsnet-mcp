@@ -4,7 +4,7 @@ Remote [Model Context Protocol](https://modelcontextprotocol.io) server for **St
 
 - **Endpoint:** `https://statsnet.co/mcp`
 - **Transport:** Streamable HTTP
-- **Official Registry name:** `io.github.usenetstate/statsnet`
+- **Official Registry name:** `io.github.statsnethq/statsnet`
 - **Website:** https://statsnet.co
 
 ## What it does
